@@ -10,8 +10,7 @@
 # $ export PATH="/usr/local/opt/mysql-client/bin:$PATH"
 # $ pip install mysqlclient
 # ------------------------------------------------------------------------------------
-
-import yaml
+# import yaml
 from flask import Flask, render_template, request, redirect, session, flash
 from flask_bootstrap import Bootstrap
 from flask_ckeditor import CKEditor
