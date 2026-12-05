@@ -14,5 +14,3 @@ Approach to building the app:
 4. Develop the backend - handle all requests
 
 TODO: fix security, validate inputs, add on additional use cases.
-
-NB. I used this code as an exercise to migrate to Django using ChatGPT as well.
